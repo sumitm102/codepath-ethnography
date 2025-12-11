@@ -1,0 +1,188 @@
+/* CodePathEthnography.css */
+
+/* --- GLOBAL STYLES & FONT SETUP --- */
+body {
+  background-color: #1e1e1e; /* Dark background, like a code editor */
+  color: #d4d4d4; /* Light grey text */
+  font-family: "Consolas", "Monospace", monospace; /* Tech/Coding font style */
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+.ethnography-site {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1,
+h2 {
+  color: #4ec9b0; /* Light green/teal for headings (common code highlight color) */
+  font-weight: 600;
+  border-bottom: 2px solid #569cd6; /* Blue line, like a console prompt */
+  padding-bottom: 10px;
+  margin-top: 40px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+/* --- HEADER / HERO SECTION --- */
+.hero-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(40, 40, 40, 0.7); /* Slightly lighter dark background */
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.subtitle {
+  color: #9cdcfe; /* Light blue */
+  font-style: italic;
+  font-size: 1.1em;
+}
+
+/* --- SCENE STYLING: GENERAL --- */
+section {
+  padding: 40px 0;
+}
+
+/* --- SCENE 2: DIALOGUE PANELS --- */
+.dialogue-panel {
+  border-left: 5px solid #569cd6; /* Blue line for structure/dialogue */
+  padding: 10px 20px;
+  margin: 20px 0;
+  background-color: #252526; /* Darker panel for dialogue box */
+  border-radius: 5px;
+}
+
+.character {
+  font-weight: bold;
+  color: #c586c0; /* Purple for variables/speakers */
+  margin-bottom: 5px;
+}
+
+.narration-note {
+  font-size: 0.9em;
+  color: #858585; /* Subtle grey for meta-notes */
+  display: block;
+  margin-top: 10px;
+}
+
+/* --- NEW SCENE 5: THE VIBE CHECK --- */
+.vibe-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.vibe-detail {
+  background-color: #2d2d2d; /* Subtle visual separation */
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #3c3c3c;
+}
+
+.workplace-mirror {
+  border: 2px dashed #ff8c00; /* Orange dashed line to indicate "mirroring" */
+}
+
+.instructor-mirror {
+  color: #ffd700; /* Gold color for the instructor's key role */
+}
+
+/* --- NEW SCENE 6: STRUCTURE VS. CHAOS (TENSION) --- */
+.tension-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.tension-point {
+  background-color: #0d1117; /* Very dark background for tension points */
+  border: 1px solid #565656;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.tension-label {
+  font-weight: bold;
+  color: #ff4500; /* Red/Orange for conflict/error */
+  display: block;
+  margin-bottom: 10px;
+  font-size: 1.2em;
+}
+
+/* --- REFLECTION / CONCLUSION --- */
+.reflection-quote {
+  border-left: 5px solid #00aaff; /* Bright blue for reflection/insight */
+  padding-left: 20px;
+  font-style: italic;
+  font-size: 1.1em;
+  margin: 30px 0;
+  color: #00aaff;
+}
+
+/* --- FOOTER --- */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  border-top: 1px solid #3c3c3c;
+  color: #858585;
+}
+
+/* Placeholder for Scene 1 Visuals (Minimal styling for the visual metaphor) */
+.video-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 2px;
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto 20px;
+}
+
+.tiny-tile {
+  height: 15px;
+  width: 15px;
+  background-color: #21a2e8;
+  border: 1px solid #b8bbc1;
+  /* Using opacity/color change to represent some being 'active' */
+}
+
+.scene-one .grid-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.scene-one .narration {
+  flex-grow: 1;
+}
+
+.narration-question {
+  font-weight: bold;
+  color: #4ec9b0;
+}
+.narration-answer {
+  border: 1px solid #4ec9b0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* Media Query for smaller screens */
+@media (max-width: 768px) {
+  .scene-one .grid-container {
+    flex-direction: column;
+  }
+  .video-tile-grid {
+    max-width: 100%;
+  }
+  .tension-container {
+    grid-template-columns: 1fr;
+  }
+}
